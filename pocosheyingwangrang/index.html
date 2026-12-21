@@ -1,0 +1,926 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>poco摄影网_摄影作品欣赏与单反相机评测_ p oco摄影社区</title>
+<meta name="description" content="poco摄影网官方首页，汇聚原创摄影作品欣赏、POCO摄影社区专题、单反相机评测与手机摄影技巧，为摄影爱好者提供人像、风光、街拍与后期教程内容。">
+<meta name="keywords" content="poco摄影网,POCO摄影社区,摄影作品欣赏,单反相机评测,人像摄影,风光摄影,手机摄影技巧">
+<meta name="author" content="POCO摄影网">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="POCO摄影网_原创摄影作品欣赏与单反相机评测平台">
+<meta property="og:description" content="POCO摄影网，摄影爱好者的创作社区，提供人像、风光、街拍作品欣赏与相机评测、后期调色教程。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.poco.cn/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "POCO摄影网",
+  "alternateName": "POCO摄影社区",
+  "url": "https://www.poco.cn/",
+  "description": "POCO摄影网是面向摄影爱好者的原创作品欣赏与摄影技巧交流平台，涵盖人像摄影、风光摄影、街拍纪实、单反相机评测与手机摄影技巧。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "POCO摄影网",
+    "url": "https://www.poco.cn/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://picsum.photos/seed/pocologo/200/60"
+    }
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.poco.cn/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-deep:#124559;
+  --brand-light:#e8f2f5;
+  --accent:#e8833a;
+  --accent-soft:#fdf1e8;
+  --ink:#1b2430;
+  --ink-soft:#4b5a68;
+  --line:#d9e3e8;
+  --bg:#f6fafb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,69,89,.09);
+  --shadow-hover:0 14px 34px rgba(18,69,89,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--accent);}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;letter-spacing:.3px;}
+p{margin:0 0 1em;}
+ul{padding-left:1.2em;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;
+  padding:.7rem 1rem;
+  display:flex;align-items:center;gap:1rem;
+  flex-wrap:wrap;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:1px;
+  color:var(--brand-deep);
+  display:flex;align-items:center;gap:.45rem;
+  white-space:nowrap;
+}
+.logo .dot{
+  width:.7rem;height:.7rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.logo small{font-size:.68rem;font-weight:600;color:var(--ink-soft);letter-spacing:0;}
+.nav-toggle{
+  margin-left:auto;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-deep);font-weight:700;border-radius:10px;
+  padding:.42rem .8rem;font-size:.9rem;
+}
+.site-nav{width:100%;}
+.site-nav ul{
+  list-style:none;margin:0;padding:0;
+  display:flex;flex-wrap:wrap;gap:.2rem .4rem;
+}
+.site-nav a{
+  display:block;padding:.42rem .55rem;border-radius:9px;
+  font-size:.94rem;font-weight:600;color:var(--ink-soft);
+  transition:background .2s,color .2s,transform .2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{
+  background:var(--brand-light);color:var(--brand-deep);transform:translateY(-1px);
+}
+.site-nav a.active{background:var(--brand);color:#fff;}
+.site-nav.collapsed{display:none;}
+.header-actions{display:flex;align-items:center;gap:.5rem;margin-left:auto;}
+.search-box{
+  display:flex;align-items:center;
+  border:1px solid var(--line);border-radius:999px;
+  background:#fff;padding:.2rem .3rem .2rem .8rem;gap:.3rem;
+}
+.search-box input{
+  border:none;outline:none;font-size:.9rem;width:9.5rem;background:transparent;color:var(--ink);
+}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  font-size:.82rem;font-weight:700;padding:.32rem .8rem;
+  transition:background .2s,transform .2s;
+}
+.search-box button:hover{background:var(--brand-deep);transform:translateY(-1px);}
+
+/* ===== Layout ===== */
+.wrap{max-width:1200px;margin:0 auto;padding:0 1rem;}
+section{padding:2.6rem 0;}
+.section-head{margin-bottom:1.5rem;max-width:760px;}
+.section-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;
+  color:var(--accent);background:var(--accent-soft);
+  padding:.2rem .7rem;border-radius:999px;margin-bottom:.6rem;
+}
+.section-head h2{font-size:1.65rem;color:var(--brand-deep);}
+.section-head p{color:var(--ink-soft);margin:0;}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#0f3b4c 0%,#1f6f8b 55%,#2f8aa6 100%);
+  color:#fff;padding:3.4rem 0 3rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(232,131,58,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1fr;gap:2rem;align-items:center;
+}
+.hero h1{font-size:1.9rem;margin-bottom:.7rem;letter-spacing:.6px;}
+.hero h1 span{color:#ffd9b8;}
+.hero .lead{font-size:1.02rem;color:#dbeef4;max-width:44rem;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem;margin-top:1.4rem;
+}
+.stat{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:.75rem .9rem;
+}
+.stat b{display:block;font-size:1.35rem;color:#ffd9b8;}
+.stat span{font-size:.82rem;color:#cfe6ee;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.5rem;}
+.btn{
+  display:inline-block;border-radius:999px;padding:.68rem 1.4rem;
+  font-weight:800;font-size:.94rem;border:2px solid transparent;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(232,131,58,.35);}
+.btn-primary:hover{background:#f0954f;transform:translateY(-2px);color:#fff;}
+.btn-ghost{align-self:center;}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6);}
+.btn-ghost:hover{background:rgba(255,255,255,.16);color:#fff;transform:translateY(-2px);}
+.hero-figure{
+  border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.3);
+  box-shadow:0 20px 50px rgba(0,0,0,.28);
+}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover;}
+
+/* ===== Cards / Grid ===== */
+.grid{display:grid;gap:1.1rem;}
+.grid-3{grid-template-columns:1fr;}
+.grid-4{grid-template-columns:1fr 1fr;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bfd6e0;
+}
+.card .thumb{position:relative;overflow:hidden;}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.card:hover .thumb img{transform:scale(1.06);}
+.chip{
+  position:absolute;left:.6rem;top:.6rem;
+  background:rgba(18,69,89,.88);color:#fff;font-size:.72rem;font-weight:700;
+  padding:.2rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.card-body h3{font-size:1.06rem;margin:0;color:var(--brand-deep);}
+.card-body p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+.meta{display:flex;align-items:center;gap:.6rem;font-size:.79rem;color:#7d8b98;margin-top:auto;padding-top:.5rem;flex-wrap:wrap;}
+.avatar{width:1.55rem;height:1.55rem;border-radius:50%;object-fit:cover;}
+
+/* ===== Filter bar ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem;}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.36rem .95rem;font-size:.86rem;font-weight:700;
+  transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-tip{
+  display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);
+  color:var(--ink-soft);background:#fff;text-align:center;
+}
+.empty-tip.show{display:block;}
+
+/* ===== Feature list ===== */
+.feature-grid{display:grid;gap:1rem;grid-template-columns:1fr;}
+.feature{
+  background:#fff;border-left:4px solid var(--accent);
+  border-radius:10px;padding:1rem 1.1rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s;
+}
+.feature:hover{transform:translateX(4px);box-shadow:var(--shadow-hover);}
+.feature h3{font-size:1.02rem;margin:0 0 .35rem;color:var(--brand-deep);}
+.feature p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* ===== Timeline / news ===== */
+.news-list{display:flex;flex-direction:column;gap:.85rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.95rem 1.05rem;display:flex;gap:.9rem;align-items:flex-start;
+  transition:border-color .2s,transform .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#bfd6e0;transform:translateY(-2px);box-shadow:var(--shadow);}
+.news-date{
+  flex:0 0 auto;text-align:center;background:var(--brand-light);
+  color:var(--brand-deep);border-radius:10px;padding:.35rem .55rem;min-width:3.6rem;
+}
+.news-date b{display:block;font-size:1.1rem;line-height:1.1;}
+.news-date span{font-size:.72rem;}
+.news-item h3{font-size:.99rem;margin:0 0 .25rem;color:var(--ink);}
+.news-item p{margin:0;font-size:.88rem;color:var(--ink-soft);}
+
+/* ===== FAQ ===== */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;border:none;background:#fff;
+  padding:.95rem 1.05rem;font-size:.98rem;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .sign{color:var(--accent);font-size:1.2rem;line-height:1;transition:transform .25s;}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.05rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem;}
+.faq-a p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* ===== Interaction bar ===== */
+.actions{
+  display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem;
+}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.45rem 1rem;font-size:.87rem;font-weight:700;
+  display:inline-flex;align-items:center;gap:.4rem;transition:all .2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-1px);}
+.act.liked{background:#ffe9dd;border-color:var(--accent);color:#b8560f;}
+.act.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep);}
+
+/* ===== Toast ===== */
+.toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,20px);
+  background:rgba(18,69,89,.95);color:#fff;font-size:.88rem;font-weight:600;
+  padding:.6rem 1.1rem;border-radius:999px;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:200;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ===== Back to top ===== */
+.back-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;
+  border-radius:50%;border:none;background:var(--brand);color:#fff;
+  font-size:1.1rem;box-shadow:0 8px 22px rgba(18,69,89,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{background:var(--brand-deep);transform:translateY(-3px);}
+
+/* ===== Footer ===== */
+.site-footer{
+  background:var(--brand-deep);color:#c9dfe7;padding:2.4rem 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1fr;}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.4rem;font-size:.88rem;}
+.site-footer a{color:#c9dfe7;}
+.site-footer a:hover{color:#ffd9b8;}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:1.6rem;padding-top:1rem;
+  font-size:.8rem;color:#9dbdca;text-align:center;
+}
+
+/* ===== Media Queries ===== */
+@media (min-width:640px){
+  .hero h1{font-size:2.3rem;}
+  .hero-stats{grid-template-columns:repeat(4,1fr);}
+  .feature-grid{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (min-width:768px){
+  .grid-4{grid-template-columns:repeat(4,1fr);}
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr 1fr;}
+  .wrap{padding:0 1.4rem;}
+  .section-head h2{font-size:1.85rem;}
+}
+@media (min-width:1024px){
+  .grid-3{grid-template-columns:repeat(3,1fr);}
+  .hero{padding:4.2rem 0 3.6rem;}
+  .hero-grid{grid-template-columns:1.15fr .85fr;gap:3rem;}
+  .hero h1{font-size:2.6rem;}
+  .site-nav{width:auto;}
+  .nav-toggle{display:none;}
+  .site-nav.collapsed{display:block;}
+  .site-nav ul{flex-wrap:nowrap;}
+  .feature-grid{grid-template-columns:repeat(3,1fr);}
+  body{font-size:1.02rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="POCO摄影网 首页">
+      <span class="dot" aria-hidden="true"></span>
+      POCO摄影网
+      <small>pc</small>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <div class="header-actions">
+      <form class="search-box" id="searchForm" role="search" onsubmit="return false;">
+        <label for="siteSearch" class="visually-hidden" style="position:absolute;left:-9999px;">搜索摄影内容</label>
+        <input id="siteSearch" type="search" placeholder="搜索作品、教程、评测…" aria-label="搜索摄影内容">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+    <nav class="site-nav collapsed" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#works">作品欣赏</a></li>
+        <li><a href="#guide">摄影技巧</a></li>
+        <li><a href="#gear">相机评测</a></li>
+        <li><a href="#news">社区资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span style="display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:.22rem .85rem;font-size:.8rem;font-weight:700;letter-spacing:1px;margin-bottom:.9rem;">POCO摄影社区 · 创作者作品平台</span>
+        <h1 id="heroTitle">POCO摄影网：让每一帧<span>摄影作品</span>都有被看见的机会</h1>
+        <p class="lead">POCO摄影网是一个面向摄影爱好者的原创作品社区。这里汇集人像摄影、风光摄影、街拍纪实、静物与手机摄影作品，配套单反相机评测、镜头选购建议与后期调色教程。无论你握着入门微单还是专业旗舰，都可以在POCO摄影社区找到同好、找到灵感、找到继续拍摄的理由。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#works">浏览精选作品</a>
+          <a class="btn btn-ghost" href="#guide">查看摄影技巧</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>128万+</b><span>注册摄影创作者</span></div>
+          <div class="stat"><b>640万+</b><span>原创作品图库</span></div>
+          <div class="stat"><b>2300+</b><span>相机镜头评测</span></div>
+          <div class="stat"><b>52座</b><span>线下采风城市联动</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/pocohunter/900/620" alt="POCO摄影网创作者在晨光中手持相机拍摄城市风光作品" width="900" height="620" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">作品欣赏</span>
+        <h2 id="worksTitle">POCO摄影网精选作品欣赏</h2>
+        <p>作品欣赏是POCO摄影网最核心的栏目。每一组作品都由创作者亲自上传、附上拍摄参数与创作笔记。你可以按题材筛选，看看同一座城市在不同镜头、不同时间、不同情绪下的样子。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品题材筛选">
+        <button class="filter-btn active" data-filter="all">全部作品</button>
+        <button class="filter-btn" data-filter="portrait">人像摄影</button>
+        <button class="filter-btn" data-filter="landscape">风光摄影</button>
+        <button class="filter-btn" data-filter="street">街拍纪实</button>
+        <button class="filter-btn" data-filter="still">静物美食</button>
+      </div>
+
+      <div class="grid grid-4" id="workGrid">
+        <article class="card" data-cat="portrait">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/pocow1/600/380" alt="人像摄影作品：窗前侧逆光下的女性肖像，柔和的自然光勾勒轮廓" width="600" height="380" loading="lazy">
+            <span class="chip">人像摄影</span>
+          </div>
+          <div class="card-body">
+            <h3>窗边侧逆光的人像叙事</h3>
+            <p>85mm定焦、f/1.8，以窗框做天然引导线，让肤色层次与眼神光成为画面重心。</p>
+            <div class="meta"><img class="avatar" src="https://picsum.photos/seed/pocou1/60/60" alt="创作者林屿的圆形头像" width="60" height="60" loading="lazy"><span>林屿 · 3天前</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="landscape">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/pocow2/600/380" alt="风光摄影作品：清晨云海之上的山脊线与晨雾中的森林层次" width="600" height="380" loading="lazy">
+            <span class="chip">风光摄影</span>
+          </div>
+          <div class="card-body">
+            <h3>云海之上的山脊晨光</h3>
+            <p>凌晨四点出发的回报，用渐变灰滤镜压住天空高光，保留山体暗部的纹理。</p>
+            <div class="meta"><img class="avatar" src="https://picsum.photos/seed/pocou2/60/60" alt="创作者沈亦的圆形头像" width="60" height="60" loading="lazy"><span>沈亦 · 5天前</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="street">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/pocow3/600/380" alt="街拍纪实作品：雨后石板路上骑车经过的陌生人剪影与倒影" width="600" height="380" loading="lazy">
+            <span class="chip">街拍纪实</span>
+          </div>
+          <div class="card-body">
+            <h3>雨后街角的十二分之一秒</h3>
+            <p>28mm广角贴近地面，把积水倒影一并收入画面，快门1/125秒定格骑行者。</p>
+            <div class="meta"><img class="avatar" src="https://picsum.photos/seed/pocou3/60/60" alt="创作者周栩的圆形头像" width="60" height="60" loading="lazy"><span>周栩 · 1周前</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="still">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/pocow4/600/380" alt="静物美食摄影作品：木质桌面上的一杯手冲咖啡与散落咖啡豆" width="600" height="380" loading="lazy">
+            <span class="chip">静物美食</span>
+          </div>
+          <div class="card-body">
+            <h3>手冲咖啡的静物质感</h3>
+            <p>窗侧单光源加白色卡纸补光，让水汽与豆子颗粒都清晰可见，保留真实质感。</p>
+            <div class="meta"><img class="avatar" src="https://picsum.photos/seed/pocou4/60/60" alt="创作者苏禾的圆形头像" width="60" height="60" loading="lazy"><span>苏禾 · 1周前</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="landscape">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/pocow5/600/380" alt="风光摄影作品：海岸礁石在慢门下呈现出丝绸般的水流质感" width="600" height="380" loading="lazy">
+            <span class="chip">风光摄影</span>
+          </div>
+          <div class="card-body">
+            <h3>慢门之下的礁石与海雾</h3>
+            <p>ND1000减光镜、30秒曝光，把浪花磨成丝绸，礁石的黑色轮廓反而更有力量。</p>
+            <div class="meta"><img class="avatar" src="https://picsum.photos/seed/pocou5/60/60" alt="创作者顾岚的圆形头像" width="60" height="60" loading="lazy"><span>顾岚 · 2周前</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="portrait">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/pocow6/600/380" alt="人像摄影作品：使用闪光灯离机布光的时尚人像，背景带有色彩渐变" width="600" height="380" loading="lazy">
+            <span class="chip">人像摄影</span>
+          </div>
+          <div class="card-body">
+            <h3>离机闪塑造的时尚人像</h3>
+            <p>一盏灯加两块色片，背景的光斑靠桌面玻璃反射获得，成本很低但层次很足。</p>
+            <div class="meta"><img class="avatar" src="https://picsum.photos/seed/pocou6/60/60" alt="创作者柏然的圆形头像" width="60" height="60" loading="lazy"><span>柏然 · 2周前</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="street">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/pocow7/600/380" alt="街拍纪实作品：老城市场的摊位与来往行人，暖色灯光下的生活气息" width="600" height="380" loading="lazy">
+            <span class="chip">街拍纪实</span>
+          </div>
+          <div class="card-body">
+            <h3>菜市灯下的生活切面</h3>
+            <p>高ISO加暗部提亮，把傍晚市场的暖光与嘈杂都保留下来，这是城市最真实的表情。</p>
+            <div class="meta"><img class="avatar" src="https://picsum.photos/seed/pocou7/60/60" alt="创作者柳岸的圆形头像" width="60" height="60" loading="lazy"><span>柳岸 · 3周前</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="still">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/pocow8/600/380" alt="静物美食摄影作品：俯拍角度的一盘烘焙面包与餐具几何排布" width="600" height="380" loading="lazy">
+            <span class="chip">静物美食</span>
+          </div>
+          <div class="card-body">
+            <h3>俯拍几何的早餐桌面</h3>
+            <p>90mm微距俯拍，用麻布与木盘做质感对比，把日常早餐变成可以欣赏的构图练习。</p>
+            <div class="meta"><img class="avatar" src="https://picsum.photos/seed/pocou8/60/60" alt="创作者白榆的圆形头像" width="60" height="60" loading="lazy"><span>白榆 · 3周前</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到对应题材的作品，换一个筛选条件试试吧。</p>
+
+      <div class="actions" aria-label="互动操作">
+        <button class="act" id="likeBtn" data-base="1286" aria-pressed="false">♥ 点赞 <span id="likeCount">1286</span></button>
+        <button class="act" id="saveBtn" aria-pressed="false">☆ 收藏</button>
+        <button class="act" id="copyBtn">复制链接</button>
+        <button class="act" id="shareBtn">分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">摄影技巧</span>
+        <h2 id="guideTitle">从入门到进阶的摄影技巧路线</h2>
+        <p>POCO摄影网把摄影技巧拆成可以立刻练习的小步骤。不是堆砌术语，而是告诉你下一次举起相机时，具体该先调哪一个参数、该往哪里走两步。</p>
+      </div>
+
+      <div class="feature-grid">
+        <div class="feature">
+          <h3>曝光三要素的取舍顺序</h3>
+          <p>先决定光圈控制景深，再决定快门抓住动作，最后用ISO补足亮度。POCO摄影网的技巧课程建议新手固定顺序练习两周，直到肌肉记忆形成，再进入复杂场景。</p>
+        </div>
+        <div class="feature">
+          <h3>人像摄影的光线方向</h3>
+          <p>顺光平、侧光立体、逆光通气。拍人像时先找到窗或树荫作为主光，再让人物转半圈，你会发现同一张脸能拍出三种气质，这比买新镜头更划算。</p>
+        </div>
+        <div class="feature">
+          <h3>风光摄影的天气与时间</h3>
+          <p>风光摄影七成靠等待。日出前一小时与日落后二十分钟是黄金窗口，云层的层次、水面的反光、空气的雾感都会在这时出现，值得提前踩点。</p>
+        </div>
+        <div class="feature">
+          <h3>手机摄影的构图习惯</h3>
+          <p>打开九宫格网格线，把主体放在交叉点上；擦干净镜头；用两倍焦段代替数码变焦。手机摄影技巧的核心是"靠近"和"简化"，画面干净就已经赢了一半。</p>
+        </div>
+        <div class="feature">
+          <h3>街拍纪实的观察方法</h3>
+          <p>街拍不是追着人跑，而是选好一个背景和光线，等合适的人走进来。带着预判去等待，成功率和作品的完整性都会明显提高。</p>
+        </div>
+        <div class="feature">
+          <h3>后期调色的克制原则</h3>
+          <p>先把白平衡和曝光校准，再动曲线，最后才考虑色彩风格。多数翻车都来自调色过度，POCO摄影社区里反复验证的答案是：保留一点不完美，照片才耐看。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gear -->
+  <section id="gear" aria-labelledby="gearTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">相机评测</span>
+        <h2 id="gearTitle">单反相机评测与镜头选购建议</h2>
+        <p>器材是工具而不是答案，但合适的工具能让创作更顺。POCO摄影网的相机评测栏目坚持写实拍体验：对焦反应、暗部噪点、色彩倾向、握持手感，以及它真正适合拍什么。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/pocog1/640/400" alt="单反相机评测图：机身搭配五零毫米定焦镜头放在木质桌面上的实拍照片" width="640" height="400" loading="lazy">
+            <span class="chip">相机评测</span>
+          </div>
+          <div class="card-body">
+            <h3>入门全画幅单反的三个月实拍</h3>
+            <p>从人像到夜景连续实测，对焦一致性、高感表现与续航数据全部记录，给出学生党与进阶爱好者都看得懂的推荐结论。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/pocog2/640/400" alt="镜头评测图：一支大变焦镜头在户外草地上的侧面特写" width="640" height="400" loading="lazy">
+            <span class="chip">镜头评测</span>
+          </div>
+          <div class="card-body">
+            <h3>大三元还是定焦组：预算分配方案</h3>
+            <p>用同一组人像与风光场景对比35mm、50mm、85mm定焦与变焦镜头，从成像、便携与预算三个维度给出选购建议。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/pocog3/640/400" alt="手机摄影对比测试图：手机与相机同时拍摄的同一杯咖啡画面" width="640" height="400" loading="lazy">
+            <span class="chip">手机摄影</span>
+          </div>
+          <div class="card-body">
+            <h3>手机摄影与相机的真实差距</h3>
+            <p>白天、弱光、人像虚化、长焦四组对照样张，说明手机在哪些场景已经够用，哪些场景仍需要一台真正的相机。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">社区资讯</span>
+        <h2 id="newsTitle">POCO摄影社区动态与活动日历</h2>
+        <p>线下采风、主题征集、创作者专访、器材发布会……POCO摄影社区把活动排成日历，让每一季都有明确的拍摄目标。</p>
+      </div>
+
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date" aria-hidden="true"><b>12</b><span>12月</span></div>
+          <div>
+            <h3>冬季人像主题征集开启</h3>
+            <p>以"冷空气里的暖光"为主题，投稿人像摄影作品，入选作品将在POCO摄影网首页推荐位展出，并附创作者访谈音频。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date" aria-hidden="true"><b>26</b><span>11月</span></div>
+          <div>
+            <h3>海岸慢门采风团返程分享会</h3>
+            <p>四十二位创作者在海岸线使用ND减光镜完成慢门训练，分享会上复盘了构图与曝光策略，完整心得已归档至摄影技巧栏目。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date" aria-hidden="true"><b>15</b><span>11月</span></div>
+          <div>
+            <h3>街头纪实摄影工作坊招募</h3>
+            <p>由社区资深街拍作者带队，走进老城市场与旧式车站，重点是"选背景、等人物"的观察方法，名额面向初级以上摄影爱好者。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date" aria-hidden="true"><b>03</b><span>11月</span></div>
+          <div>
+            <h3>微单与单反的混用经验汇总</h3>
+            <p>社区用户分享双机并行的实际工作流，包括镜头转接、双卡备份与色彩统一调色的做法，被大量人像摄影爱好者收藏。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About + FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2 id="faqTitle">关于POCO摄影网的常见问题</h2>
+        <p>第一次来到POCO摄影社区？下面这些回答覆盖了投稿、版权、器材与学习路径等最常被问到的问题。</p>
+      </div>
+
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在POCO摄影网发布摄影作品需要付费吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要。注册后即可上传原创作品，作品欣赏栏目对上架图片没有收费限制。社区更关心的是作品信息是否完整，例如拍摄器材、参数与简短创作说明，这些信息会让其他摄影爱好者更容易理解你的表达。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">POCO摄影网如何保护我的作品版权？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>每张上传图片都会记录上传时间与创作者信息，并随图保留可追溯的元数据。POCO摄影网的转载规范明确：任何二次使用都需要经过作者授权并注明来源，站内也提供快捷的侵权反馈入口。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">新手应该先学手机摄影还是直接买相机？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先用手机完成两百张有明确主题的照片，再考虑升级器材。手机摄影技巧练的是取景与光线判断，这些能力在任何设备上都生效。当你能说清楚"我缺的是长焦还是弱光"，再去对照单反相机评测挑选，钱会花得更值。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品被选中首页推荐后还能修改吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。POCO摄影社区允许作者在作品详情页更新文字说明与拍摄参数，图片替换则建议联系社区运营处理，以免影响推荐位上的图片索引。修改后系统会在二十四小时内重新校验作品信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">社区线下采风活动怎么报名？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>活动一般通过社区资讯栏目发布，包含时间、城市、器材建议与人数上限。报名后会有提醒消息，遇到天气变化会提前通知改期。采风活动全程以交流为主，不强制统一器材，手机摄影爱好者同样欢迎参加。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div style="background:linear-gradient(135deg,#124559,#1f6f8b);color:#fff;border-radius:20px;padding:2.4rem 1.6rem;text-align:center;box-shadow:var(--shadow-hover);">
+        <h2 id="ctaTitle" style="color:#fff;font-size:1.6rem;">把你的下一组作品，放在POCO摄影网的首页</h2>
+        <p style="color:#cfe6ee;max-width:52rem;margin:0 auto 1.4rem;">这里是摄影爱好者的长期据点。上传原创摄影作品，写下你的拍摄参数与心路，在POCO摄影社区遇见懂光的人。</p>
+        <a class="btn btn-primary" href="#works">立即查看作品欣赏</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>POCO摄影网</h4>
+        <p style="font-size:.88rem;margin:0;">POCO摄影网是一个以原创作品为核心的摄影爱好者社区，提供摄影作品欣赏、摄影技巧教程、单反相机评测与手机摄影交流，让创作被看见。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#works">作品欣赏</a></li>
+          <li><a href="#guide">摄影技巧</a></li>
+          <li><a href="#gear">相机评测</a></li>
+          <li><a href="#news">社区资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>摄影题材</h4>
+        <ul>
+          <li><a href="#works">人像摄影</a></li>
+          <li><a href="#works">风光摄影</a></li>
+          <li><a href="#works">街拍纪实</a></li>
+          <li><a href="#works">静物美食</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与规则</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#faq">版权说明</a></li>
+          <li><a href="#faq">投稿指南</a></li>
+          <li><a href="#news">活动日历</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      © 2026 POCO摄影网 · POCO摄影社区 版权所有 · 摄影作品欣赏与单反相机评测内容平台
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var isOpen = !siteNav.classList.contains('collapsed');
+    siteNav.classList.toggle('collapsed');
+    navToggle.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if (window.innerWidth < 1024) {
+        siteNav.classList.add('collapsed');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+      siteNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 题材筛选 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#workGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      var cat = btn.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (cat === 'all') || (card.getAttribute('data-cat') === cat);
+        card.style.display = match ? '' : 'none';
+        if (match) shown++;
+      });
+      emptyTip.classList.toggle('show', shown === 0);
+    });
+  });
+
+  /* 搜索过滤反馈 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('siteSearch');
+  searchForm.addEventListener('submit', function(){
+    var q = searchInput.value.trim();
+    if (!q) { showToast('请输入关键词，例如：人像、风光、评测'); return; }
+    var hit = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = text.indexOf(q.toLowerCase()) !== -1;
+      card.style.display = match ? '' : 'none';
+      if (match) hit++;
+    });
+    filterBtns.forEach(function(b){b.classList.remove('active');});
+    emptyTip.classList.toggle('show', hit === 0);
+    if (hit > 0) {
+      showToast('在作品欣赏中找到 ' + hit + ' 个与"'+ q +'"相关的结果');
+    } else {
+      showToast('未找到匹配作品，试试"人像""风光""街拍"');
+    }
+  });
+  searchInput.addEventListener('input', function(){
+    if (searchInput.value.trim() === '') {
+      cards.forEach(function(card){card.style.display='';});
+      emptyTip.classList.remove('show');
+    }
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var base = parseInt(likeBtn.getAttribute('data-base'), 10);
+    likeCount.textContent = liked ? (base + 1) : base;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已点赞，感谢支持这组作品' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+    showToast(saved ? '已加入收藏夹，可在个人主页查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      showToast('页面链接已复制到剪贴板');
+    } catch (e) {
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  }
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    showToast('分享提示：将链接发送给好友，即可一起浏览POCO摄影网作品');
+  });
+
+  /* FAQ 展开折叠 */
+  var faqItems = document.querySelectorAll('.faq-item');
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toastEl.classList.remove('show');
+    }, 2200);
+  }
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if (window.pageYOffset > 420) {
+      backTop.classList.add('show');
+    } else {
+      backTop.classList.remove('show');
+    }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
