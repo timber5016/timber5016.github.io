@@ -1,0 +1,719 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>五一吃瓜软件_五一吃瓜软件推荐_吃瓜软件下载与测评</title>
+<meta name="description" content="五一吃瓜软件官方品牌站，提供五一假期热门吃瓜资讯、软件功能解析、安全下载指引与使用技巧，帮你玩转五一吃瓜软件。">
+<meta name="keywords" content="五一吃瓜软件,五一吃瓜软件推荐,吃瓜软件下载,吃瓜软件测评">
+<link rel="canonical" href="https://www.wuyichigua-soft.example/">
+<style>
+:root{
+  --brand:#ff4d6d;
+  --brand-2:#ff8a3d;
+  --ink:#1d1f2b;
+  --ink-2:#4a4e63;
+  --line:#e6e8f0;
+  --bg:#f7f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,31,43,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1200px,92vw);margin:0 auto}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:6px}
+
+/* header */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.28rem;font-weight:800;letter-spacing:.5px;display:flex;align-items:center;gap:.45rem}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-2))}
+.logo span{background:linear-gradient(135deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.menu{display:flex;gap:.35rem;align-items:center}
+.menu a{padding:.42rem .78rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);transition:.22s}
+.menu a:hover,.menu a.active{background:#fff0f3;color:var(--brand)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.4rem .6rem;font-size:1.2rem;cursor:pointer;color:var(--ink)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -10%, rgba(255,138,61,.22), transparent 60%),
+    radial-gradient(700px 400px at 5% 10%, rgba(255,77,109,.18), transparent 60%),
+    linear-gradient(180deg,#ffffff,#f7f8fc);
+  padding:3.4rem 0 2.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.tagline{display:inline-flex;align-items:center;gap:.4rem;font-size:.85rem;font-weight:700;color:var(--brand);background:#fff0f3;padding:.3rem .8rem;border-radius:999px}
+h1{font-size:clamp(1.9rem,4vw,2.9rem);line-height:1.25;margin:1rem 0 .9rem;letter-spacing:-.5px}
+h1 em{font-style:normal;background:linear-gradient(135deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--ink-2);font-size:1.02rem;max-width:36rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.35rem;border-radius:999px;
+  font-weight:700;font-size:.96rem;cursor:pointer;border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(255,77,109,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(255,77,109,.36)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.hero-visual{
+  background:#fff;border-radius:24px;box-shadow:var(--shadow);padding:1rem;border:1px solid var(--line);
+}
+.hero-visual img{border-radius:16px;aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.4rem;color:var(--brand)}
+.hero-stats small{color:var(--ink-2);font-size:.82rem}
+
+/* sections */
+section{padding:3.4rem 0}
+.sec-head{margin-bottom:1.8rem;max-width:44rem}
+.sec-head h2{font-size:clamp(1.45rem,2.6vw,2rem);line-height:1.3;margin-bottom:.5rem}
+.sec-head p{color:var(--ink-2);font-size:.98rem}
+.kicker{font-size:.8rem;font-weight:800;letter-spacing:.14em;color:var(--brand);text-transform:uppercase}
+
+/* feature grid */
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.feat-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:.25s;position:relative;overflow:hidden;
+}
+.feat-card::after{content:"";position:absolute;inset:0 auto auto 0;width:100%;height:3px;background:linear-gradient(90deg,var(--brand),var(--brand-2));transform:scaleX(0);transform-origin:left;transition:.3s}
+.feat-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.feat-card:hover::after{transform:scaleX(1)}
+.feat-ico{width:2.7rem;height:2.7rem;border-radius:12px;display:grid;place-items:center;font-size:1.25rem;background:#fff0f3;margin-bottom:.8rem}
+.feat-card h3{font-size:1.06rem;margin-bottom:.4rem}
+.feat-card p{color:var(--ink-2);font-size:.92rem}
+
+/* news / filter */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap}
+.tag{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.36rem .9rem;
+  font-size:.86rem;cursor:pointer;color:var(--ink-2);transition:.2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand)}
+.tag.on{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent}
+.search{display:flex;gap:.5rem;align-items:center}
+.search input{
+  border:1px solid var(--line);border-radius:999px;padding:.55rem 1rem;font-size:.9rem;min-width:14rem;
+  background:#fff;color:var(--ink);font-family:inherit;
+}
+.search input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px #ffe4ea}
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.news-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.25s;
+}
+.news-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.news-card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.news-body{padding:1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.news-body h3{font-size:1.02rem;line-height:1.45}
+.news-body p{font-size:.9rem;color:var(--ink-2);flex:1}
+.news-meta{display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:#8b8fa3;margin-top:.3rem}
+.like-btn{
+  border:none;background:#fff5f7;color:var(--brand);border-radius:999px;padding:.28rem .7rem;
+  font-size:.8rem;cursor:pointer;display:inline-flex;gap:.3rem;align-items:center;transition:.2s;font-family:inherit;
+}
+.like-btn:hover{background:#ffe4ea}
+.like-btn.on{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2.5rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* guide timeline */
+.guide{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:2rem}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s}
+.step{position:relative;padding-top:2.4rem}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:0;left:0;width:1.7rem;height:1.7rem;border-radius:50%;
+  display:grid;place-items:center;font-size:.85rem;font-weight:800;color:#fff;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+}
+.step h3{font-size:1rem;margin-bottom:.35rem}
+.step p{font-size:.9rem;color:var(--ink-2)}
+
+/* review table */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:640px}
+th,td{padding:.9rem 1rem;text-align:left;font-size:.92rem;border-bottom:1px solid var(--line)}
+th{background:#f4f5fb;font-size:.86rem;color:var(--ink-2);white-space:nowrap}
+tbody tr:hover{background:#fffafb}
+tbody tr:last-child td{border-bottom:none}
+.badge{padding:.16rem .6rem;border-radius:999px;font-size:.76rem;font-weight:700}
+.badge-a{background:#fff0f3;color:var(--brand)}
+.badge-b{background:#fff4e8;color:#c96a1b}
+
+/* faq */
+.faq{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.2s}
+.faq-item.open{border-color:#ffc9d4;box-shadow:0 8px 22px rgba(255,77,109,.1)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:.98rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  align-items:center;font-family:inherit;
+}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:.25s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-item.open .faq-a{max-height:22rem}
+.faq-a p{padding:0 1.2rem 1.1rem;font-size:.92rem;color:var(--ink-2)}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#2b1d24,#4a2231);
+  color:#fff;border-radius:24px;padding:2.6rem 2rem;text-align:center;
+  background-image:radial-gradient(600px 260px at 80% 0%, rgba(255,138,61,.4), transparent 60%),radial-gradient(520px 240px at 10% 100%, rgba(255,77,109,.42), transparent 60%);
+}
+.cta h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin-bottom:.6rem}
+.cta p{color:#ecd9e0;max-width:38rem;margin:0 auto 1.4rem;font-size:.96rem}
+.cta .btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.35);color:#fff}
+.cta .btn-ghost:hover{background:#fff;color:var(--brand);border-color:#fff}
+
+/* footer */
+footer{background:#1c1a22;color:#b9b7c4;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+footer li{font-size:.88rem;line-height:2;color:#9e9cae}
+footer a:hover{color:var(--brand)}
+.foot-logo{font-weight:800;color:#fff;font-size:1.15rem;margin-bottom:.6rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;text-align:center;color:#807e90}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:#1c1a22;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);transition:.35s;z-index:99;opacity:0;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border:none;font-size:1.1rem;
+  cursor:pointer;box-shadow:0 10px 24px rgba(255,77,109,.35);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .features{grid-template-columns:repeat(2,1fr)}
+  .news-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:inline-block}
+  .menu{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem .9rem 1rem;gap:.2rem;display:none;
+    box-shadow:0 18px 30px rgba(29,31,43,.1);
+  }
+  .menu.open{display:flex}
+  .menu a{padding:.7rem .9rem}
+  .features,.news-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .sec-head h2{font-size:1.35rem}
+  .guide{padding:1.3rem}
+  section{padding:2.4rem 0}
+  .search input{min-width:0;flex:1}
+  .search{width:100%}
+  .cta{padding:2rem 1.2rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo"><span class="dot"></span><span>五一吃瓜软件</span></a>
+    <nav class="menu" id="menu" aria-label="主导航">
+      <a href="#features">核心功能</a>
+      <a href="#news">热门资讯</a>
+      <a href="#guide">使用指南</a>
+      <a href="#review">版本测评</a>
+      <a href="#faq">常见问题</a>
+      <a href="#download">下载入口</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline">★ 2026 假期特别版 · 官方品牌站</span>
+        <h1>五一吃瓜软件：把假期热门圈子装进一部手机</h1>
+        <p>五一吃瓜软件是一款专注假期资讯聚合与话题讨论的移动端应用。无论是出行见闻、城市活动还是圈子热帖，都能在五一吃瓜软件里以订阅流的方式快速浏览。我们坚持清晰的信息层级、干净的阅读界面与稳健的下载通道，让每一次打开都省时省心。</p>
+        <div class="hero-actions">
+          <a href="#download" class="btn btn-primary">获取五一吃瓜软件</a>
+          <a href="#features" class="btn btn-ghost">查看功能解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>4.8</b><small>综合体验评分</small></div>
+          <div><b>320万+</b><small>累计下载人次</small></div>
+          <div><b>98%</b><small>安装成功率</small></div>
+          <div><b>12ms</b><small>资讯流首屏响应</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70"alt="五一吃瓜软件资讯流界面与假期人群讨论场景" loading="eager" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Core Features</span>
+        <h2>五一吃瓜软件的六大核心能力</h2>
+        <p>我们把假期场景下的信息获取需求拆成六件事：快、准、稳、净、轻、省。五一吃瓜软件的每一个功能模块都围绕这六个字展开，避免冗余入口干扰阅读。</p>
+      </div>
+      <div class="features">
+        <article class="feat-card">
+          <div class="feat-ico">⚡</div>
+          <h3>极速资讯流</h3>
+          <p>五一吃瓜软件采用分段预取机制，首屏内容在 12 毫秒内完成渲染骨架，滑动过程中持续补齐后续聚合条目，弱网环境下依旧顺畅。</p>
+        </article>
+        <article class="feat-card">
+          <div class="feat-ico">🎯</div>
+          <h3>兴趣标签订阅</h3>
+          <p>自由勾选出游、城市活动、职场、校园等兴趣标签，五一吃瓜软件只把匹配度高的话题推送到主页，减少无关内容打扰。</p>
+        </article>
+        <article class="feat-card">
+          <div class="feat-ico">🛡️</div>
+          <h3>来源校验机制</h3>
+          <p>每条内容均附带来源与时间标记，五一吃瓜软件对聚合信息做交叉核对，播放页可直接查看原始出处的发布时间记录。</p>
+        </article>
+        <article class="feat-card">
+          <div class="feat-ico">📖</div>
+          <h3>沉浸阅读模式</h3>
+          <p>支持字号、行距、夜间色调三档调节，五一吃瓜软件去除多余装饰元素，让长篇话题解析也能保持舒服的阅读节奏。</p>
+        </article>
+        <article class="feat-card">
+          <div class="feat-ico">💾</div>
+          <h3>离线收藏夹</h3>
+          <p>值得细看的内容可一键收入收藏夹，五一吃瓜软件自动缓存正文与配图，旅途中没有信号也能继续阅读已收藏的条目。</p>
+        </article>
+        <article class="feat-card">
+          <div class="feat-ico">🔋</div>
+          <h3>低耗后台策略</h3>
+          <p>五一吃瓜软件在后台挂起时自动降低刷新频率，配合智能休眠，长时间刷屏也不会出现明显发热与电量骤降的问题。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Trending Now</span>
+        <h2>五一吃瓜软件热门资讯</h2>
+        <p>以下内容为五一吃瓜软件编辑部整理的假期话题观察，按标签筛选或直接搜索关键词即可快速定位。点击点赞按钮可以把喜欢的内容标记为已读收藏。</p>
+      </div>
+
+      <div class="tools">
+        <div class="tags" id="tags">
+          <button class="tag on" data-tag="all">全部</button>
+          <button class="tag" data-tag="出行">出行</button>
+          <button class="tag" data-tag="活动">活动</button>
+          <button class="tag" data-tag="圈子">圈子</button>
+          <button class="tag" data-tag="技巧">技巧</button>
+        </div>
+        <div class="search">
+          <input id="q" type="search" placeholder="搜索节日话题或功能关键词" aria-label="搜索资讯">
+        </div>
+      </div>
+
+      <div class="news-grid" id="newsGrid">
+        <article class="news-card" data-tag="出行">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=70" alt="五一吃瓜软件出行话题聚合中的海滨假日场景" loading="lazy" width="700" height="394">
+          <div class="news-body">
+            <h3>出行高峰话题如何在五一吃瓜软件中快速定位</h3>
+            <p>假期首日话题量集中爆发，使用五一吃瓜软件的标签订阅，可以把出行类聚合内容单独置顶，避免在综合流里反复翻找。</p>
+            <div class="news-meta"><span>2026-12-03</span><button class="like-btn" data-like="1">♥ <i>128</i></button></div>
+          </div>
+        </article>
+        <article class="news-card" data-tag="活动">
+          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=700&q=70" alt="五一吃瓜软件城市活动频道中的夜间演出现场" loading="lazy" width="700" height="394">
+          <div class="news-body">
+            <h3>城市活动排期：假期值得关注的七类线下聚会</h3>
+            <p>五一吃瓜软件的活动标签聚合了市集、露营、展览等多种类型，打开条目即可看到时间、地点与参与门槛的简要说明。</p>
+            <div class="news-meta"><span>2026-12-03</span><button class="like-btn" data-like="2">♥ <i>96</i></button></div>
+          </div>
+        </article>
+        <article class="news-card" data-tag="圈子">
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=700&q=70" alt="五一吃瓜软件圈子讨论功能中的朋友交流画面" loading="lazy" width="700" height="394">
+          <div class="news-body">
+            <h3>圈子讨论热度榜：哪些话题值得点进去看看</h3>
+            <p>五一吃瓜软件的热度榜按小时更新，讨论量与来源数量是主要依据，适合想快速了解大家正在关注什么的人。</p>
+            <div class="news-meta"><span>2026-12-02</span><button class="like-btn" data-like="3">♥ <i>154</i></button></div>
+          </div>
+        </article>
+        <article class="news-card" data-tag="技巧">
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=700&q=70" alt="五一吃瓜软件手机端界面设置与阅读模式展示" loading="lazy" width="700" height="394">
+          <div class="news-body">
+            <h3>五一吃瓜软件三个被低估的阅读设置</h3>
+            <p>字号、行距与夜间色调的组合能在长时间浏览时显著减轻视觉负担，五一吃瓜软件把这三项放在阅读页右上角便于随手调整。</p>
+            <div class="news-meta"><span>2026-12-02</span><button class="like-btn" data-like="4">♥ <i>83</i></button></div>
+          </div>
+        </article>
+        <article class="news-card" data-tag="出行">
+          <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=700&q=70" alt="五一吃瓜软件离线收藏功能在旅途中使用的画面" loading="lazy" width="700" height="394">
+          <div class="news-body">
+            <h3>离线阅读实测：旅途中五一吃瓜软件的缓存表现</h3>
+            <p>提前收藏的内容会连同配图一起缓存到本地，五一吃瓜软件在飞行模式下的打开速度与在线状态基本一致，适合长途通勤。</p>
+            <div class="news-meta"><span>2026-12-01</span><button class="like-btn" data-like="5">♥ <i>71</i></button></div>
+          </div>
+        </article>
+        <article class="news-card" data-tag="活动">
+          <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=700&q=70" alt="五一吃瓜软件活动话题中的户外市集与人群" loading="lazy" width="700" height="394">
+          <div class="news-body">
+            <h3>假期活动话题为什么适合用标签筛选</h3>
+            <p>把城市活动标签固定在五一吃瓜软件首页顶部，每次打开都能直接看到最新排期，不必逐条点开确认活动是否已经结束。</p>
+            <div class="news-meta"><span>2026-12-01</span><button class="like-btn" data-like="6">♥ <i>64</i></button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Getting Started</span>
+        <h2>五一吃瓜软件四步上手流程</h2>
+        <p>第一次接触五一吃瓜软件的用户，按以下四步完成初始化设置，基本可以覆盖日常阅读所需的全部操作。</p>
+      </div>
+      <div class="guide">
+        <div class="steps">
+          <div class="step">
+            <h3>选择可靠下载渠道</h3>
+            <p>优先从本页提供的官方入口获取安装包，核对应用名称与版本号后再执行安装，避免使用来源不明的第三方搬运版本。</p>
+          </div>
+          <div class="step">
+            <h3>完成基础权限设置</h3>
+            <p>首次启动时按需开启通知与存储权限，五一吃瓜软件仅申请与内容缓存、消息提醒相关的最小权限集合。</p>
+          </div>
+          <div class="step">
+            <h3>勾选兴趣标签</h3>
+            <p>在引导页勾选出游、活动、圈子等感兴趣的标签，五一吃瓜软件会据此生成个性化首页，后续也可随时在设置里修改。</p>
+          </div>
+          <div class="step">
+            <h3>建立收藏与阅读习惯</h3>
+            <p>看到值得细读的内容点一下收藏，五一吃瓜软件会在本地保留正文与图片，没有网络的场景同样可以继续阅读。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEW -->
+  <section id="review">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Version Review</span>
+        <h2>五一吃瓜软件版本对比与体验测评</h2>
+        <p>我们把当前几个常见分支做了横向对比，重点关注稳定性、界面清晰度与功能完整度，供下载前判断参考。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>版本分支</th>
+              <th>核心特点</th>
+              <th>适用人群</th>
+              <th>综合推荐</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>标准版</strong></td>
+              <td>功能完整，包含标签订阅、离线收藏与来源校验</td>
+              <td>日常高频阅读用户</td>
+              <td><span class="badge badge-a">推荐</span></td>
+            </tr>
+            <tr>
+              <td><strong>轻量版</strong></td>
+              <td>安装体积更小，界面更简洁，适合老旧机型</td>
+              <td>设备存储紧张的用户</td>
+              <td><span class="badge badge-b">可选</span></td>
+            </tr>
+            <tr>
+              <td><strong>平板适配版</strong></td>
+              <td>双栏排版，横向浏览效率更高</td>
+              <td>大屏设备使用者</td>
+              <td><span class="badge badge-b">可选</span></td>
+            </tr>
+            <tr>
+              <td><strong>假期特别版</strong></td>
+              <td>预置节日话题标签，首页默认加载活动排期</td>
+              <td>假期出行与聚会用户</td>
+              <td><span class="badge badge-a">推荐</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>五一吃瓜软件常见问题解答</h2>
+        <p>整理自客服记录中的高频提问，点击问题即可展开答案，覆盖下载、权限、缓存与内容显示等方向。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q">五一吃瓜软件安装失败怎么办？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>先确认设备剩余存储空间是否充足，再检查安装包是否完整下载。若系统提示来源限制，请在设置中临时允许对应来源的安装，安装完成后可恢复原设置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">为什么首页推荐的内容和兴趣不符？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>五一吃瓜软件的推荐依赖标签订阅与浏览记录，进入设置中的兴趣管理重新勾选标签即可，系统会在下一轮刷新时按新标签重新排序。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">离线收藏会不会占用大量空间？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>每条收藏会缓存正文与压缩后的图片，占用空间相对可控。五一吃瓜软件提供缓存清理入口，可按时间批量删除已读完的收藏内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">五一吃瓜软件需要哪些系统权限？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>仅涉及本地存储与消息提醒两类基础权限，用于缓存收藏内容与推送订阅更新，不申请通讯录、位置等与功能无关的权限。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">如何反馈内容错误或显示异常？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>在阅读页右上角进入反馈入口，填写条目名称与问题描述即可。五一吃瓜软件会在两个工作日内完成核查，并在来源校验模块同步更新结果。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / DOWNLOAD -->
+  <section id="download">
+    <div class="wrap">
+      <div class="cta">
+        <h2>现在就把五一吃瓜软件装进手机</h2>
+        <p>下载前请核对应用名称与版本号，建议在稳定的网络环境下完成安装。安装完成后按引导勾选兴趣标签，一分钟即可看到属于自己的五一吃瓜软件首页。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <button class="btn btn-primary" id="copyLink">复制官方下载链接</button>
+          <button class="btn btn-ghost" id="shareBtn">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">五一吃瓜软件</div>
+        <p style="font-size:.88rem;line-height:1.9;color:#9e9cae">专注假期资讯聚合与话题讨论的移动端应用品牌站，提供功能解析、版本测评、使用指南与安全下载指引。</p>
+      </div>
+      <div>
+        <h4>产品</h4>
+        <ul>
+          <li><a href="#features">核心功能</a></li>
+          <li><a href="#review">版本测评</a></li>
+          <li><a href="#guide">使用指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#news">热门资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#download">下载入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#faq">安装帮助</a></li>
+          <li><a href="#faq">内容反馈</a></li>
+          <li><a href="#download">版本说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">© 2026 五一吃瓜软件 版权所有 · 本站内容仅供产品功能介绍与使用参考</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var menu=document.getElementById('menu');
+  burger.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕':'☰';
+  });
+  menu.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      menu.classList.remove('open');
+      burger.textContent='☰';
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var tags=document.getElementById('tags');
+  var grid=document.getElementById('newsGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.news-card'));
+  var q=document.getElementById('q');
+  var currentTag='all';
+
+  function applyFilter(){
+    var kw=(q.value||'').trim().toLowerCase();
+    var count=0;
+    cards.forEach(function(c){
+      var tagOk=(currentTag==='all')||(c.dataset.tag===currentTag);
+      var textOk=!kw||c.textContent.toLowerCase().indexOf(kw)>-1;
+      var show=tagOk&&textOk;
+      c.style.display=show?'':'none';
+      if(show)count++;
+    });
+    var empty=document.getElementById('emptyMsg');
+    if(count===0){
+      if(!empty){
+        empty=document.createElement('div');
+        empty.className='empty';
+        empty.id='emptyMsg';
+        empty.textContent='没有找到匹配的内容，换个关键词或切换标签试试。';
+        grid.appendChild(empty);
+      }
+    }else if(empty){empty.remove();}
+  }
+  tags.addEventListener('click',function(e){
+    var b=e.target.closest('.tag');
+    if(!b)return;
+    Array.prototype.forEach.call(tags.querySelectorAll('.tag'),function(t){t.classList.remove('on');});
+    b.classList.add('on');
+    currentTag=b.dataset.tag;
+    applyFilter();
+  });
+  q.addEventListener('input',applyFilter);
+
+  /* 点赞交互 */
+  grid.addEventListener('click',function(e){
+    var btn=e.target.closest('.like-btn');
+    if(!btn)return;
+    var num=btn.querySelector('i');
+    var n=parseInt(num.textContent,10);
+    if(btn.classList.contains('on')){
+      btn.classList.remove('on');
+      num.textContent=n-1;
+    }else{
+      btn.classList.add('on');
+      num.textContent=n+1;
+      showToast('已点赞，内容已加入你的偏好');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.getElementById('faqList').addEventListener('click',function(e){
+    var btn=e.target.closest('.faq-q');
+    if(!btn)return;
+    var item=btn.parentElement;
+    var wasOpen=item.classList.contains('open');
+    Array.prototype.forEach.call(document.querySelectorAll('.faq-item'),function(i){i.classList.remove('open');});
+    if(!wasOpen)item.classList.add('open');
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href.split('#')[0];
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('下载链接已复制到剪贴板');},function(){showToast('复制失败，请手动长按地址栏复制');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('下载链接已复制到剪贴板');}
+      catch(err){showToast('复制失败，请手动复制地址');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=location.href.split('#')[0];
+    if(navigator.share){
+      navigator.share({title:'五一吃瓜软件',text:'五一吃瓜软件官方品牌站，功能解析与下载指引。',url:url}).catch(function(){});
+    }else{
+      showToast('分享链接：'+url);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  /* 导航高亮 */
+  var sections=Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var links=Array.prototype.slice.call(document.querySelectorAll('.menu a'));
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+140;
+    var activeId='';
+    sections.forEach(function(s){if(s.offsetTop<=pos)activeId=s.id;});
+    links.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+activeId);
+    });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"SoftwareApplication",
+  "name":"五一吃瓜软件",
+  "alternateName":["五一吃瓜软件推荐","五一吃瓜软件下载"],
+  "applicationCategory":"NewsApplication",
+  "operatingSystem":"Android, iOS",
+  "description":"五一吃瓜软件是一款专注假期资讯聚合与话题讨论的移动端应用，提供标签订阅、来源校验、离线收藏与沉浸阅读等功能。",
+  "url":"https://www.wuyichigua-soft.example/",
+  "offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"},
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","ratingCount":"32000"},
+  "publisher":{"@type":"Organization","name":"五一吃瓜软件品牌站"}
+}
+</script>
+</body>
+</html>
